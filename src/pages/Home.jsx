@@ -1,3 +1,4 @@
+// Home Page Component
 import { useState } from "react";
 import Hero from "../components/Hero";
 import Categories from "../components/Categories";
