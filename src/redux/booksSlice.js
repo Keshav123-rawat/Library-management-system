@@ -1,3 +1,4 @@
+// Redux slice for managing books
 import { createSlice } from "@reduxjs/toolkit";
 import books from "../data/books";
 
