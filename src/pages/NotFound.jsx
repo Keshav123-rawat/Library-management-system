@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 
+// 404 Page
 function NotFound() {
   const location = useLocation();
 
