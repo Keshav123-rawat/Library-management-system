@@ -1,3 +1,4 @@
+// Main Application Component
 import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
