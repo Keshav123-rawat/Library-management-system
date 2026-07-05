@@ -1,3 +1,4 @@
+// Navigation Bar Component
 import { Link } from "react-router-dom";
 
 function Navbar({ search, setSearch }) {
